@@ -1,6 +1,6 @@
 Flask==2.3.2
 Werkzeug==2.3.6
-Jinja2==3.1.2
+Jinja2==3.1.6
 requests==2.31.0
 PyYAML==6.0
 pycryptodome==3.18.0
